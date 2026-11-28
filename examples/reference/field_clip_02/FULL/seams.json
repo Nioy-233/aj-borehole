@@ -1,0 +1,546 @@
+[
+  {
+    "index": 0,
+    "from_frame": 0,
+    "to_frame": 6,
+    "row": 293,
+    "prior_offset": [
+      26,
+      0
+    ],
+    "applied_offset": [
+      30,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14400,
+    "alignment": {
+      "seam": 0,
+      "k": 0,
+      "j": 1,
+      "d0": 26,
+      "dy": -5.82,
+      "dx": 4.18,
+      "ncc": 0.78,
+      "ncc0": 0.749,
+      "used": [
+        -4.0,
+        4.18
+      ]
+    },
+    "correction": [
+      -4.0,
+      4.18,
+      26,
+      30
+    ],
+    "residual": 14.8
+  },
+  {
+    "index": 1,
+    "from_frame": 6,
+    "to_frame": 8,
+    "row": 273,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12960,
+    "alignment": {
+      "seam": 1,
+      "k": 1,
+      "j": 2,
+      "d0": 35,
+      "dy": -0.37,
+      "dx": 1.02,
+      "ncc": 0.94,
+      "ncc0": 0.94,
+      "used": [
+        -0.37,
+        1.02
+      ]
+    },
+    "correction": [
+      -0.37,
+      1.02,
+      35,
+      35
+    ],
+    "residual": 9.4
+  },
+  {
+    "index": 2,
+    "from_frame": 8,
+    "to_frame": 13,
+    "row": 258,
+    "prior_offset": [
+      27,
+      0
+    ],
+    "applied_offset": [
+      27,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12480,
+    "alignment": {
+      "seam": 2,
+      "k": 2,
+      "j": 3,
+      "d0": 27,
+      "dy": 0.6,
+      "dx": 0.95,
+      "ncc": 0.908,
+      "ncc0": 0.908,
+      "used": null
+    },
+    "correction": null,
+    "residual": 10.6
+  },
+  {
+    "index": 3,
+    "from_frame": 13,
+    "to_frame": 16,
+    "row": 235,
+    "prior_offset": [
+      36,
+      0
+    ],
+    "applied_offset": [
+      36,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14400,
+    "alignment": {
+      "seam": 3,
+      "k": 3,
+      "j": 4,
+      "d0": 36,
+      "dy": 0.17,
+      "dx": 2.13,
+      "ncc": 0.928,
+      "ncc0": 0.928,
+      "used": [
+        0.17,
+        2.13
+      ]
+    },
+    "correction": [
+      0.17,
+      2.13,
+      36,
+      36
+    ],
+    "residual": 10.3
+  },
+  {
+    "index": 4,
+    "from_frame": 16,
+    "to_frame": 18,
+    "row": 221,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14400,
+    "alignment": {
+      "seam": 4,
+      "k": 4,
+      "j": 5,
+      "d0": 35,
+      "dy": -1.3,
+      "dx": -3.13,
+      "ncc": 0.877,
+      "ncc0": 0.874,
+      "used": null
+    },
+    "correction": null,
+    "residual": 10.5
+  },
+  {
+    "index": 5,
+    "from_frame": 18,
+    "to_frame": 22,
+    "row": 206,
+    "prior_offset": [
+      28,
+      0
+    ],
+    "applied_offset": [
+      28,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 13440,
+    "alignment": {
+      "seam": 5,
+      "k": 5,
+      "j": 6,
+      "d0": 28,
+      "dy": 1.42,
+      "dx": -2.48,
+      "ncc": 0.712,
+      "ncc0": 0.711,
+      "used": null
+    },
+    "correction": null,
+    "residual": 20.6
+  },
+  {
+    "index": 6,
+    "from_frame": 22,
+    "to_frame": 26,
+    "row": 184,
+    "prior_offset": [
+      34,
+      0
+    ],
+    "applied_offset": [
+      34,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 11040,
+    "alignment": {
+      "seam": 6,
+      "k": 6,
+      "j": 7,
+      "d0": 34,
+      "dy": 2.92,
+      "dx": -4.37,
+      "ncc": 0.763,
+      "ncc0": 0.758,
+      "used": null
+    },
+    "correction": null,
+    "residual": 16.4
+  },
+  {
+    "index": 7,
+    "from_frame": 26,
+    "to_frame": 31,
+    "row": 168,
+    "prior_offset": [
+      31,
+      0
+    ],
+    "applied_offset": [
+      34,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14400,
+    "alignment": {
+      "seam": 7,
+      "k": 7,
+      "j": 8,
+      "d0": 31,
+      "dy": -2.67,
+      "dx": -0.44,
+      "ncc": 0.801,
+      "ncc0": 0.785,
+      "used": [
+        -2.67,
+        -0.44
+      ]
+    },
+    "correction": [
+      -2.67,
+      -0.44,
+      31,
+      34
+    ],
+    "residual": 15.6
+  },
+  {
+    "index": 8,
+    "from_frame": 31,
+    "to_frame": 36,
+    "row": 152,
+    "prior_offset": [
+      31,
+      0
+    ],
+    "applied_offset": [
+      31,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 5760,
+    "alignment": {
+      "seam": 8,
+      "k": 8,
+      "j": 9,
+      "d0": 31,
+      "dy": 0.49,
+      "dx": -1.44,
+      "ncc": 0.884,
+      "ncc0": 0.884,
+      "used": [
+        0.49,
+        -1.44
+      ]
+    },
+    "correction": [
+      0.49,
+      -1.44,
+      31,
+      31
+    ],
+    "residual": 19.4
+  },
+  {
+    "index": 9,
+    "from_frame": 36,
+    "to_frame": 40,
+    "row": 133,
+    "prior_offset": [
+      31,
+      0
+    ],
+    "applied_offset": [
+      31,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12000,
+    "alignment": {
+      "seam": 9,
+      "k": 9,
+      "j": 10,
+      "d0": 31,
+      "dy": 5.64,
+      "dx": 1.02,
+      "ncc": 0.729,
+      "ncc0": 0.725,
+      "used": null
+    },
+    "correction": null,
+    "residual": 17.8
+  },
+  {
+    "index": 10,
+    "from_frame": 40,
+    "to_frame": 44,
+    "row": 114,
+    "prior_offset": [
+      34,
+      0
+    ],
+    "applied_offset": [
+      38,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 18240,
+    "alignment": {
+      "seam": 10,
+      "k": 10,
+      "j": 11,
+      "d0": 34,
+      "dy": -7.08,
+      "dx": 0.57,
+      "ncc": 0.846,
+      "ncc0": 0.771,
+      "used": [
+        -4.0,
+        0.57
+      ]
+    },
+    "correction": [
+      -4.0,
+      0.57,
+      34,
+      38
+    ],
+    "residual": 16.9
+  },
+  {
+    "index": 11,
+    "from_frame": 44,
+    "to_frame": 47,
+    "row": 102,
+    "prior_offset": [
+      28,
+      0
+    ],
+    "applied_offset": [
+      28,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 10560,
+    "alignment": {
+      "seam": 11,
+      "k": 11,
+      "j": 12,
+      "d0": 28,
+      "dy": -0.2,
+      "dx": -1.56,
+      "ncc": 0.884,
+      "ncc0": 0.884,
+      "used": [
+        -0.2,
+        -1.56
+      ]
+    },
+    "correction": [
+      -0.2,
+      -1.56,
+      28,
+      28
+    ],
+    "residual": 13.5
+  },
+  {
+    "index": 12,
+    "from_frame": 47,
+    "to_frame": 49,
+    "row": 80,
+    "prior_offset": [
+      33,
+      0
+    ],
+    "applied_offset": [
+      32,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14880,
+    "alignment": {
+      "seam": 12,
+      "k": 12,
+      "j": 13,
+      "d0": 33,
+      "dy": 1.38,
+      "dx": 1.4,
+      "ncc": 0.902,
+      "ncc0": 0.9,
+      "used": [
+        1.38,
+        1.4
+      ]
+    },
+    "correction": [
+      1.38,
+      1.4,
+      33,
+      32
+    ],
+    "residual": 11.6
+  },
+  {
+    "index": 13,
+    "from_frame": 49,
+    "to_frame": 53,
+    "row": 62,
+    "prior_offset": [
+      29,
+      0
+    ],
+    "applied_offset": [
+      25,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12000,
+    "alignment": {
+      "seam": 13,
+      "k": 13,
+      "j": 14,
+      "d0": 29,
+      "dy": 6.51,
+      "dx": 0.15,
+      "ncc": 0.872,
+      "ncc0": 0.836,
+      "used": [
+        4.0,
+        0.15
+      ]
+    },
+    "correction": [
+      4.0,
+      0.15,
+      29,
+      25
+    ],
+    "residual": 12.7
+  },
+  {
+    "index": 14,
+    "from_frame": 53,
+    "to_frame": 60,
+    "row": 37,
+    "prior_offset": [
+      33,
+      0
+    ],
+    "applied_offset": [
+      33,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 15840,
+    "alignment": {
+      "seam": 14,
+      "k": 14,
+      "j": 15,
+      "d0": 33,
+      "dy": 8.0,
+      "dx": -5.17,
+      "ncc": 0.844,
+      "ncc0": 0.837,
+      "used": null
+    },
+    "correction": null,
+    "residual": 14.2
+  },
+  {
+    "index": 15,
+    "from_frame": 60,
+    "to_frame": 67,
+    "row": 20,
+    "prior_offset": [
+      28,
+      0
+    ],
+    "applied_offset": [
+      30,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 13920,
+    "alignment": {
+      "seam": 15,
+      "k": 15,
+      "j": 16,
+      "d0": 28,
+      "dy": -2.1,
+      "dx": 3.09,
+      "ncc": 0.901,
+      "ncc0": 0.897,
+      "used": [
+        -2.1,
+        3.09
+      ]
+    },
+    "correction": [
+      -2.1,
+      3.09,
+      28,
+      30
+    ],
+    "residual": 11.5
+  }
+]

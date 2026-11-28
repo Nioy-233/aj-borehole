@@ -1,0 +1,96 @@
+{
+  "version": "1.0.1",
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.4.4",
+    "opencv_python": "4.13.0.92"
+  },
+  "selection": "common",
+  "examples": [
+    {
+      "file": "field_clip_01.mkv",
+      "fps": 25.0,
+      "frame_count": 96,
+      "width": 384,
+      "height": 288,
+      "source_frame_range": [
+        0,
+        95
+      ],
+      "keyframes": [
+        0,
+        4,
+        6,
+        11,
+        15,
+        22,
+        36,
+        41,
+        43,
+        45,
+        85,
+        88,
+        93,
+        95
+      ],
+      "methods": {
+        "B0": {
+          "rows": 287,
+          "columns": 480,
+          "seams": 13,
+          "band_rows": 29
+        },
+        "FULL": {
+          "rows": 279,
+          "columns": 480,
+          "seams": 13,
+          "band_rows": 2
+        }
+      }
+    },
+    {
+      "file": "field_clip_02.mkv",
+      "fps": 25.0,
+      "frame_count": 68,
+      "width": 384,
+      "height": 288,
+      "source_frame_range": [
+        0,
+        67
+      ],
+      "keyframes": [
+        0,
+        6,
+        8,
+        13,
+        16,
+        18,
+        22,
+        26,
+        31,
+        36,
+        40,
+        44,
+        47,
+        49,
+        53,
+        60,
+        67
+      ],
+      "methods": {
+        "B0": {
+          "rows": 351,
+          "columns": 480,
+          "seams": 16,
+          "band_rows": 45
+        },
+        "FULL": {
+          "rows": 343,
+          "columns": 480,
+          "seams": 16,
+          "band_rows": 1
+        }
+      }
+    }
+  ]
+}

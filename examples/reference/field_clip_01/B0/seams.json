@@ -1,0 +1,249 @@
+[
+  {
+    "index": 0,
+    "from_frame": 0,
+    "to_frame": 4,
+    "row": 237,
+    "prior_offset": [
+      28,
+      0
+    ],
+    "applied_offset": [
+      28,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 6240,
+    "alignment": null,
+    "correction": null,
+    "residual": 23.2
+  },
+  {
+    "index": 1,
+    "from_frame": 4,
+    "to_frame": 6,
+    "row": 215,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12000,
+    "alignment": null,
+    "correction": null,
+    "residual": 14.2
+  },
+  {
+    "index": 2,
+    "from_frame": 6,
+    "to_frame": 11,
+    "row": 200,
+    "prior_offset": [
+      25,
+      0
+    ],
+    "applied_offset": [
+      25,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 7200,
+    "alignment": null,
+    "correction": null,
+    "residual": 27.6
+  },
+  {
+    "index": 3,
+    "from_frame": 11,
+    "to_frame": 15,
+    "row": 175,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14400,
+    "alignment": null,
+    "correction": null,
+    "residual": 37.1
+  },
+  {
+    "index": 4,
+    "from_frame": 15,
+    "to_frame": 22,
+    "row": 160,
+    "prior_offset": [
+      29,
+      0
+    ],
+    "applied_offset": [
+      29,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 6720,
+    "alignment": null,
+    "correction": null,
+    "residual": 40.3
+  },
+  {
+    "index": 5,
+    "from_frame": 22,
+    "to_frame": 36,
+    "row": 139,
+    "prior_offset": [
+      31,
+      0
+    ],
+    "applied_offset": [
+      31,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 7200,
+    "alignment": null,
+    "correction": null,
+    "residual": 15.9
+  },
+  {
+    "index": 6,
+    "from_frame": 36,
+    "to_frame": 41,
+    "row": 120,
+    "prior_offset": [
+      33,
+      0
+    ],
+    "applied_offset": [
+      33,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 6240,
+    "alignment": null,
+    "correction": null,
+    "residual": 13.3
+  },
+  {
+    "index": 7,
+    "from_frame": 41,
+    "to_frame": 43,
+    "row": 103,
+    "prior_offset": [
+      32,
+      0
+    ],
+    "applied_offset": [
+      32,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 14880,
+    "alignment": null,
+    "correction": null,
+    "residual": 10.5
+  },
+  {
+    "index": 8,
+    "from_frame": 43,
+    "to_frame": 45,
+    "row": 85,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 12960,
+    "alignment": null,
+    "correction": null,
+    "residual": 16.4
+  },
+  {
+    "index": 9,
+    "from_frame": 45,
+    "to_frame": 85,
+    "row": 70,
+    "prior_offset": [
+      25,
+      0
+    ],
+    "applied_offset": [
+      25,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 6240,
+    "alignment": null,
+    "correction": null,
+    "residual": 38.2
+  },
+  {
+    "index": 10,
+    "from_frame": 85,
+    "to_frame": 88,
+    "row": 45,
+    "prior_offset": [
+      35,
+      0
+    ],
+    "applied_offset": [
+      35,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 16800,
+    "alignment": null,
+    "correction": null,
+    "residual": 19.2
+  },
+  {
+    "index": 11,
+    "from_frame": 88,
+    "to_frame": 93,
+    "row": 30,
+    "prior_offset": [
+      28,
+      0
+    ],
+    "applied_offset": [
+      28,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 13440,
+    "alignment": null,
+    "correction": null,
+    "residual": 40.6
+  },
+  {
+    "index": 12,
+    "from_frame": 93,
+    "to_frame": 95,
+    "row": 8,
+    "prior_offset": [
+      42,
+      0
+    ],
+    "applied_offset": [
+      42,
+      0
+    ],
+    "gate_passed": true,
+    "common_pixels": 19680,
+    "alignment": null,
+    "correction": null,
+    "residual": 21.7
+  }
+]
